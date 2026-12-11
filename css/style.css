@@ -676,11 +676,12 @@ kbd {
 .blank {
   display: inline-block;
   width: calc(var(--chars, 5) * 0.58em + 0.5em);
+  height: 1.02em;
   margin: 0 0.14em;
-  vertical-align: baseline;
+  vertical-align: -0.1em;
   border-bottom: 3px solid rgba(167, 139, 250, 0.9);
   border-radius: 4px;
-  background: linear-gradient(180deg, transparent 55%, rgba(167, 139, 250, 0.16) 55%);
+  background: linear-gradient(180deg, transparent 58%, rgba(167, 139, 250, 0.16) 58%);
   box-shadow: 0 10px 26px -14px rgba(167, 139, 250, 1);
   animation: blankPulse 2.6s ease-in-out infinite;
 }

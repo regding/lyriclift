@@ -465,7 +465,14 @@
 
     var used = {};
     (data.songs || []).forEach(function (song) {
-      (song.lines || []).forEach(function (line) { if (line.word) used[line.word] = true; });
+      (song.lines || []).forEach(function (line, index) {
+        if (!line || !line.word) return;
+        if (used[line.word]) {
+          problems.push('target word reused: "' + line.word + '" in ' + song.id + ' line ' + (index + 1) + ' and ' + used[line.word]);
+        } else {
+          used[line.word] = song.id + ' line ' + (index + 1);
+        }
+      });
     });
     Object.keys(data.vocab || {}).forEach(function (word) {
       if (!used[word]) problems.push('vocab entry never used: ' + word);

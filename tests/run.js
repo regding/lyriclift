@@ -78,6 +78,18 @@ test('every line has a Chinese translation', function () {
   });
 });
 
+test('target words are unique across the whole pack', function () {
+  var owners = {};
+  songs.forEach(function (song) {
+    song.lines.forEach(function (line) {
+      if (!line.word) return;
+      assert.ok(!owners[line.word], line.word + ' appears twice');
+      owners[line.word] = song.id;
+    });
+  });
+  assert.strictEqual(Object.keys(owners).length, Object.keys(vocab).length);
+});
+
 /* ---------------------------------------------------------------------- */
 
 group('question generation');
