@@ -1,0 +1,24 @@
+{
+  "name": "lyriclift",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zero-dependency English-learning game built on public-domain and original song lyrics.",
+  "homepage": "https://regding.github.io/lyriclift/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/regding/lyriclift.git"
+  },
+  "scripts": {
+    "test": "node tests/run.js",
+    "test:dom": "node tests/dom.js"
+  },
+  "keywords": [
+    "english-learning",
+    "game",
+    "lyrics",
+    "vanilla-js",
+    "github-pages",
+    "public-domain"
+  ],
+  "license": "MIT"
+}

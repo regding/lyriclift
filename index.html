@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LyricLift · 用歌词学英语</title>
+  <meta name="description" content="LyricLift 是一个零依赖的英语学习小游戏：用公有领域经典歌曲与原创歌词练习填词、词义、排句和听写。">
+  <meta name="theme-color" content="#08080f">
+  <meta property="og:title" content="LyricLift · 用歌词学英语">
+  <meta property="og:description" content="填词、辨义、排句、听写。9 首歌，54 句歌词，全部为公有领域或原创，无版权风险。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+    <span class="grain"></span>
+  </div>
+
+  <main id="app" class="app" tabindex="-1">
+    <noscript>
+      <p class="noscript">LyricLift 需要开启 JavaScript 才能运行。</p>
+    </noscript>
+  </main>
+
+  <footer class="site-foot">
+    <p>歌词均为公有领域传统歌曲或本项目原创 · 代码 MIT · 歌词 CC0</p>
+    <p class="site-foot-sub">No copyrighted lyrics. Just words worth singing.</p>
+  </footer>
+
+  <div id="live" class="sr-only" role="status" aria-live="polite"></div>
+
+  <script src="js/content.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
